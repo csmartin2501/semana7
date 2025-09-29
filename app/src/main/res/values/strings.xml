@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">My Wallet</string>
+    <string name="login">Ingresar</string>
+    <string name="logout">Cerrar Sesión</string>
+</resources>
